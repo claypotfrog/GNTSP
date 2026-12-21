@@ -1,0 +1,30 @@
+<p spacebelow=10>This page is a quick tour of how the app is laid out and how you move around in it.  The other help pages go into each part in detail.  (<i>These pages say "tap".  On a desktop computer, a tap is a click of the mouse.</i>)</p>
+<h3>The Five Pages</h3>
+<p spacebelow=10>Across the bottom of the screen is the navigation bar with the app's five pages.  Tap an icon to go to that page.  The icon of the page you are on is highlighted.  (If you would rather see the icons without their names, turn off "Show Text on Navigation Bar" in "Program Wide Settings".)</p>
+<p spacebelow=10><img src="binfile:help/images/footer.png"></p>
+<ul><li><b>Read</b>: <a href="help:Reading the NT Text">Reading the NT Text</a>, the Greek New Testament (SBLGNT) and an English translation (LEB).  Tap any Greek word to see its dictionary entry and parsing.</li>
+<li><b>Forms</b>: <a href="help:Forms &amp; Paradigms">Forms &amp; Paradigms</a>, tables of Greek grammatical forms to study, and reviews that test how well you recognize verb and noun forms.</li>
+<li><b>Vocabulary</b>: <a href="help:Reviewing Vocabulary">Reviewing Vocabulary</a>, lists of vocabulary words to review, and <a href="help:Creating Vocabulary">Creating Vocabulary</a>, tools to make your own lists.</li>
+<li><b>Search</b>: <a href="help:Searching">Searching</a>, to find Greek words, forms, or English definitions, and verses which contain two words.</li>
+<li><b>About</b>: these help pages and all of the app's settings.</li></ul>
+<p spacebelow=10>Each page remembers where you were.  If you leave the Read page in the middle of John 3 to look something up on the Search page, the Read page is still at John 3 when you tap its icon again.</p>
+<h3>The Page Header</h3>
+<p spacebelow=10>Every page has the same header at the top.  On the left is the back arrow; in the middle is the page's title; and on the right is an icon which shows and hides the scroll buttons (see <a href="help:Scrolling">Scrolling</a>).  Some pages have a second row in the header with the page's own buttons, like the Read page with its Greek and English tabs.  When the screen is wide enough, for example when you turn your device sideways, both rows fit on one line.</p>
+<p spacebelow=10><img src="binfile:help/images/read-header.png"></p>
+<p spacebelow=10>If a title is too long for the space, it is shortened and ends with "…".</p>
+<h3>Going Back</h3>
+<p spacebelow=10>The back arrow in the upper left takes you back to the page you were on before, and the one before that, and so on, just like the back button of a web browser.  When you come back to a page, it is the way you left it: the same chapter and verse, the same search, the same list.</p>
+<p spacebelow=10>On Android, the device's own Back button (or back gesture) does the same thing.  If a drop-down list or a dialog box is open, Back closes it first.  If the keyboard is showing, Back lowers the keyboard first.  (<i>On a desktop computer, the Escape key closes an open list or dialog box.</i>)</p>
+<p spacebelow=10>When you tap an icon in the navigation bar, you start a new trip into that page.  So if you are deep in the Forms page (in a paradigm, for example) and tap the Forms icon, Back takes you first to the top of the Forms page, and then to wherever you were before you tapped the icon.</p>
+<p spacebelow=10>When there is nowhere further back to go, the app tells you so.  On the Read page, a message asks you to press Back once more to close the app.  Press Back again within two seconds and the app closes; otherwise nothing happens.</p>
+<p spacebelow=10><img src="binfile:help/images/readback-toast.png"></p>
+<h3>Lists and Dialog Boxes</h3>
+<p spacebelow=10>Many buttons open a drop-down list.  The list opens with your present choice highlighted and in view, even in long lists like the books of the New Testament.  Tap a line to choose it.  Tap anywhere outside the list to close it without changing anything.</p>
+<p spacebelow=10>Dialog boxes (for example, the box for editing a word's definition) stay open when you turn your device, and move above the keyboard when it comes up.  If a box is too tall for the screen, swipe up and down to see the rest of it.  You can swipe beside the box as well as on it, which is a good way to scroll without tapping one of its buttons by accident.</p>
+<p spacebelow=10>When something you did has finished (for example, resetting a vocabulary list), a short message appears for a moment under the header and then fades away.  You do not need to do anything with it.</p>
+<h3>Settings</h3>
+<p spacebelow=10>All the settings are on the About page, in groups: "Program Wide Settings", "Greek Text Settings", "Greek Word Lookups", "English Text Settings", "Vocabulary Settings", "Backup and Sync Settings", and "Help Files Settings".  Tap a group to see its settings.  Every change takes effect at once and is remembered; there is no "Save" or "Accept" button for the page.</p>
+<p spacebelow=10><img src="binfile:help/images/about-page.png"></p>
+<p spacebelow=10>"How To Use This App" on the About page brings up the list of these help pages.</p>
+<h3>Typing</h3>
+<p spacebelow=10>Every field you can type into has a letter at its right end.  "A" means your device's own keyboard; "Ω" means the app's built-in Greek keyboard, which turns Latin letters into Greek as you type.  In most fields, a tap on the letter switches between the two.  See <a href="help:Typing in Greek">Typing in Greek</a> for everything about typing Greek.</p>

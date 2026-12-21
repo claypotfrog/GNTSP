@@ -1,5 +1,4 @@
 <p spacebelow="5">		<u><b>PRESENT</u></b></p>
-<p>	<u>Indicative	Subjunctive</u></p>
 <p>	<u>Indicative	Subjunctive	Optative	Imperative</u></p>
 <p>1st sg	δείκνυμι	δεικνύω	δεικνύοιμι	&mdash;</p>
 <p>2nd sg	δείκνυς	δεικνύῃς	δεικνύοις	δείκνυ</p>
@@ -41,7 +40,6 @@
 <p spacebelow="10">3rd pl	δείξουσι(ν)</p>
 
 <p spacebelow="5">		<u><b>AORIST</u></b></p>
-<p>	<u>Indicative	Subjunctive</u></p>
 <p>	<u>Indicative	Subjunctive	Optative	Imperative</u></p>
 <p>1st sg	ἔδειξα 	δείξω	δείξαιμι	&mdash;</p>
 <p>2nd sg	ἔδειξας	δείξῃς	δείξαις	δεῖξον</p>

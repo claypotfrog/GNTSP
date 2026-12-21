@@ -20,6 +20,14 @@
 
 <p><u>Participle</u></p>
 <p>	<u>Masc.	Neut.</u></p>
+<p>nom sg	τιθέμενος	τιθέμενον</p>
+<p>acc sg	τιθέμενον	τιθέμενον</p>
+<p>gen sg	τιθεμένου	τιθεμένου</p>
+<p spacebelow="5">dat sg	τιθεμένῳ	τιθεμένῳ</p>
+<p>nom pl	τιθέμενοι	τιθέμενα</p>
+<p>acc pl	τιθεμένους	τιθέμενα</p>
+<p>gen pl	τιθεμένων	τιθεμένων</p>
+<p spacebelow="10">dat pl	τιθεμένοις	τιθεμένοις</p>
 <p>	<u>Fem.</u></p>
 <p>nom sg	τιθεμένη</p>
 <p>acc sg	τιθεμένην</p>
@@ -70,6 +78,14 @@
 
 <p><u>Participle</u></p>
 <p>	<u>Masc.	Neut.</u></p>
+<p>nom sg	τεθείς	τεθέν</p>
+<p>acc sg	τεθέντα	τεθέν</p>
+<p>gen sg	τεθέντος	τεθέντος</p>
+<p spacebelow="5">dat sg	τεθέντῳ	τεθέντῳ</p>
+<p>nom pl	τεθέντες	τεθέντα</p>
+<p>acc pl	τεθέντας	τεθέντα</p>
+<p>gen pl	τεθέντων	τεθέντων</p>
+<p spacebelow="10">dat pl	τεθεῖσι(ν)	τεθεῖσι(ν)</p>
 <p>	<u>Fem.</u></p>
 <p>nom sg	τεθεῖσα</p>
 <p>acc sg	τεθεῖσαν</p>
@@ -94,6 +110,14 @@
 
 <p><u>Participle</u></p>
 <p>	<u>Masc.	Neut.</u></p>
+<p>nom sg	τεθειμένος	τεθειμένον</p>
+<p>acc sg	τεθειμένον	τεθειμένον</p>
+<p>gen sg	τεθειμένου	τεθειμένου</p>
+<p spacebelow="5">dat sg	τεθειμένῳ	τεθειμένῳ</p>
+<p>nom pl	τεθειμένοι	τεθειμένα</p>
+<p>acc pl	τεθειμένους	τεθειμένα</p>
+<p>gen pl	τεθειμένων	τεθειμένων</p>
+<p spacebelow="10">dat pl	τεθειμένοις	τεθειμένοις</p>
 <p>	<u>Fem.</u></p>
 <p>nom sg	τεθειμένη</p>
 <p>acc sg	τεθειμένην</p>

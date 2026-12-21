@@ -1,0 +1,24 @@
+<p spacebelow=10>While you read the Greek text, every word can tell you about itself.</p>
+<h3>The Word Box</h3>
+<p spacebelow=10>Tap any word in the Greek text.  The word is marked, and a box comes up with the word's dictionary entry and gloss.  Below the gloss is the grammatical parsing of the word in this place.  In the upper right corner is the total number of times this word appears (in any form) in the Greek New Testament.</p>
+<p spacebelow=10><img src="binfile:help/images/wordclick.png"></p>
+<p spacebelow=10>Tap anywhere on the box (except its button) to go to the Details page for this word.  Tap anywhere outside the box to close it.</p>
+<p spacebelow=10><img src="binfile:help/images/details-logos.png"></p>
+<p spacebelow=10>On the Details page you see the word's dictionary entry, its part of speech, its gloss, the number of times it occurs, and the number of different forms in which it appears in the text.  If the word is a verb, its principal parts are there too, and any notes you have added to the word.  See <a href="help:Word Details">Word Details</a> for everything you can do on this page.  The back arrow in the upper left brings you back to the Read page, at the same place.</p>
+<h3>Hiding the Parsing</h3>
+<p spacebelow=10>If you would rather work out the parsing yourself before you see it, the box can hide it until you ask.  Press and hold on the box (for over a second) to switch between showing and hiding the parsing.  The box changes at once.  (You can also change this with the "Show Parsing Info" switch in "Greek Text Settings".)</p>
+<p spacebelow=10>From then on, when you tap a word, the box shows the dictionary entry and gloss, and two lines in italics in place of the parsing tell you how to see it.</p>
+<p spacebelow=10><img src="binfile:help/images/no-parsing-shown.png"></p>
+<p spacebelow=10>Tap the box once to show the parsing.  Once it is showing, a tap on the box goes to the Details page as usual.  So with the parsing hidden, it takes two taps to reach the Details page.</p>
+<h3>Highlighting a Word Throughout the Book</h3>
+<p spacebelow=10>To see every place a word appears in the book you are reading, press and hold the word for a moment, or tap the "Highlight All" button at the bottom of the word box.  Every form of the word is highlighted throughout the book.</p>
+<p spacebelow=10>A label (a "pill") appears at the top of the text with the word and how many times it appears in this book, for example "εἰμί: 445 in John ×".  For a moment, a small tag over the word you pressed tells you which of those places it is ("1 of 445"), and an outline around the word blinks.</p>
+<p spacebelow=10><img src="binfile:help/images/hilited.png"></p>
+<p spacebelow=10>Tap the pill to remove the highlighting.  (When you tap a word that is highlighted, its box's button reads "Clear Highlights", which removes the highlighting as well.)  Highlighting another word replaces the first one.</p>
+<h3>Going from Place to Place</h3>
+<p spacebelow=10>The round arrows on either side of the pill take you from one highlighted place to the next: the down arrow (on the right) to the next place, the up arrow (on the left) to the one before.  The text scrolls so that the place is about a third of the way down the screen, an outline around the word blinks so you can spot it, and the tag over the word shows which place it is.</p>
+<p spacebelow=10>While that place is on the screen, the pill shows it too, for example "εἰμί: 7 of 445 in John ×".  If you scroll away, the pill shows the plain count again, and the arrows go on from where you are now.  Past the last place in the book, the down arrow goes round to the first one (and the up arrow, before the first place, round to the last).</p>
+<h3>Highlights and Other Books</h3>
+<p spacebelow=10>Normally the highlighting goes away when you open a different book.  If you would like the same word highlighted in every book you open, turn on "Keep Hilites Across Books" in "Greek Text Settings".  The word then stays highlighted until you tap the pill.</p>
+<p spacebelow=10>Words are also highlighted for you when you jump to a verse from a list of occurrences (see <a href="help:Word Details">Word Details</a>) or from a search for verses with two words (see <a href="help:Searching">Searching</a>).</p>
+<p spacebelow=10>(<i>Highlighting a word is separate from highlighting a verse with a color.  Verse highlights are made in the Verse Actions box and stay until you remove them; see <a href="help:Verse Actions">Verse Actions</a>.</i>)</p>

@@ -1,87 +1,77 @@
 <p spacebelow=10><img src="binfile:help/images/search.png"></p>
-<p spacebelow=10>Clicking on the Search icon brings you to the Search screen.  Here you can search for Greek words and for English definitions.</p>
-<p spacebelow=10><img src="binfile:help/images/search-screen.png"></p>
-<p spacebelow=10>Notice that there is an "Ω" at the end of the field indicating that the built-in Greek keyboard is enabled.  However, when you click in the field, you will not see the Greek keyboard indicator.  This field ALWAYS types in Greek.  You cannot disable it.  Similarly, if you are searching for "English Definitions" then the built-in Greek keyboard is always disabled.  You can see the keyboard mappings for the Greek keyboard by long-pressing on the "Ω".  (See "Typing in Greek" on the "About" page for more information how to use the built-in Greek keyboard.)</p>
-<p spacebelow=10>You select which part of the database you wish to search through using the top pull-down list labeled "Search".  You have three options: "Greek Words", "Greek Forms", and "English Definitions".  "Greek Words" searches for words based on their dictionary entry.  "Greek Forms" search for words based on any of their forms found in the New Testament.</p>
-<p spacebelow=10><img src="binfile:help/images/search-word-options.png"></p>
-<p spacebelow=10>For example, typing "ηλθον" will not turn up any entries under "Greek Words" because it is not the dictionary form of a word.</p>
-<p spacebelow=10><img src="binfile:help/images/search-hlthon-word.png"></p>
-<p spacebelow=10>But switching the Search pull-down to "Greek Forms" will turn up an entry, "ἔρχομαι", because "ἦλθον" is an aorist form of the verb "ἔρχομαι".</p>
-<p spacebelow=10><img src="binfile:help/images/search-hlthon-form.png"></p>
-<p spacebelow=10>Below the "Search" pull-down is the "Text" pull-down.  This allows you to control where in the word you search.</p>
-<p spacebelow=10><img src="binfile:help/images/search-text-options.png"></p>
-<p spacebelow=10>You can search for combinations of letters at the beginning a word, at the end of a word, or anywhere within that word (which includes, of course, beginning and ending).  You can also do a wildcard search which gives you complete control of what you search for in which positions.</p>
-<p spacebelow=10>In the image below, we are searching for all words which begin with "βαλ".  As you can see, there are four words which begin with "βαλ" in the Greek text.</p>
-<p spacebelow=10><img src="binfile:help/images/search-bal-begin.png"></p>
-<p spacebelow=10>But here we switch to "Appears Anywhere", and you can see that there are twenty-four words in the Greek text which have the letters "βαλ" anywhere in the dictionary word.</p>
-<p spacebelow=10><img src="binfile:help/images/search-bal-anywhere.png"></p>
-<p spacebelow=10>Finally, if we switch to "Ends With", we see that there are no words in the Greek text which end with "βαλ".</p>
-<p spacebelow=10><img src="binfile:help/images/search-bal-ends.png"></p>
-<p spacebelow=10>But if you were studying the athematic "μι" verbs, you could use the "Ends With" option to discover that there are ten "ωμι" verbs in the Greek text, "δίδωμι" and nine compounds based on it.</p>
-<p spacebelow=10><img src="binfile:help/images/search-wmi-ends.png"></p>
-<p spacebelow=10>The final option is a wildcard search.  This gives you complete control over what you search for.  You type into the search field like normal, but there are additional "special" characters you can use.  First is the question mark ("?") which acts as a wildcard.  The question mark will match any characters of any length (including matching nothing).  This allows you to do much more complicated searches.</p>
-<p spacebelow=10>Image that we want to find all the "μι" verbs which begin with the prefix "απο".  (We'll just use "απ" in our search since the "ο" disappears before vowels.)  Set the "Text" drop-down to "Wildcard Search" and then enter "απ?μι" in the search field.  This shows us that there are seven verbs which begin with "απ" and end with "μι".</p>
-<p spacebelow=10><img src="binfile:help/images/search-wildcard.png"></p>
-<p spacebelow=10>But we also know that the "π" in "απo" becomes a "φ" before an aspirated vowel (a vowel with a rough breathing).  Our present search doesn't catch words that begin with "αφ".  We could search for "α?μι", but that will show us words which do not begin with "απ" or "αφ" like "ἀνίημι".</p>
-<p spacebelow=10>What we want to is search for words which begin EITHER with "απ" or "αφ".  For that we use the brackets "[]".  All characters enclosed in brackets will be searched for one at a time keeping the rest of the search string the same.  So if we type "α[πφ]" we mean that we want to search for either "απ" or "αφ".</p>
-<p spacebelow=10>So in our search field this time, we'll change our previous search of "απ?μι" to "α[πφ]?μι".  Now we've told the program to search for "απ?μι" and "αφ?μι".  This shows us nine matches, the seven words that began with "απ" and now two extra that begin with "αφ".</p>
-<p spacebelow=10><img src="binfile:help/images/search-wildcard-bracket.png"></p>
-<p spacebelow=10>You can only use brackets once in a wildcard search.  You cannot enter something like "α[πφ]?[ηι]μι".  That search will return nothing.  But you can include as many question marks as you like.  In the image below we are searching for all words which begin with "β" and are followed by an "α" and then a "λ" with anything (including nothing) in-between.</p>
-<p spacebelow=10><img src="binfile:help/images/search-wildcard-multiple.png"></p>
-<p spacebelow=10>(<i>The question mark and brackets can only be used when you select "Wildcard Search".  They are automatically removed from any other type of search.</i>)</p>
-<h3>Sorting</h3>
-<p spacebelow=10>Up until now, all of our results have been sorted alphabetically by the Greek word.  This is indicated by the Sort icon in the upper right which is labeled "A" to "Ω".  But if you click on the Sort icon, you have four possible options for sorting your results: alphabetically by the Greek word either ascending (A-Ω) or descending (Ω-A), or numerically by the number of times the word appears in the Greek New Testament (count), again either ascending (1-9) or descending (9-1).</p>
-<p spacebelow=10><img src="binfile:help/images/search-show-sort.png"></p>
-<p spacebelow=10>Clicking on any of these lines will immediately resort your results.  So in the image below, we have resorted the same "ωμι" results to show them alphabetically descending, from "Ω" to "A".</p>
-<p spacebelow=10><img src="binfile:help/images/search-sort-Z-A.png"></p>
-<p spacebelow=10>And here, we have resorted the same results to show them by "Count Descending" so that the words are displayed by their frequency in the text.</p>
-<p spacebelow=10><img src="binfile:help/images/search-sort-9-1.png"></p>
-<p spacebelow=10>You can also search in the definitions of words by selecting "English Definitions" from the Search drop-down.  The Text drop-down will switch to "Appears Anywhere" since that is the only way you can search the English definitions.</p>
-<p spacebelow=10><img src="binfile:help/images/search-english.png"></p>
-<p spacebelow=10>Here we are searching for all Greek words which have "encourage" in their glosses.  You can see that there are four words which contain the word "encourage". (<i>Note this also finds "encouragement" because it includes the text "encourage".</i>)</p>
+<p spacebelow=10>Tap the Search icon to go to the Search page.  Here you can look for Greek words, Greek forms, and English definitions, and find the verses which contain two words you choose.  The page has two modes: "Basic Search", for everyday searches, and "Advanced Search", which gives you more control.  The app always starts in Basic Search.</p>
+<h3>Basic Search</h3>
+<p spacebelow=10><img src="binfile:help/images/search-basic.png"></p>
+<p spacebelow=10>Below the header is the search field, and below it two tabs, "Greek" and "English".</p>
+<ul><li><b>Greek</b> finds the Greek words (dictionary words) which <i>begin with</i> what you type.</li>
+<li><b>English</b> finds the Greek words whose English definitions <i>contain</i> what you type.</li></ul>
+<p spacebelow=10>The results appear as you type; there is no button to press.  Here we have typed "βαλ", and there are four Greek words which begin with those letters.  Each result shows the dictionary word, its gloss, and (on the right) the number of times it appears in the Greek New Testament.  The line above the results tells you how many matches there are.</p>
+<p spacebelow=10>With "Greek" chosen, the field always types Greek: the "Ω" at its end tells you so.  Type Latin letters and Greek ones appear (type "bal" for "βαλ").  You do not need to type accents or breathings.  Tap the "Ω" to see the keyboard map, which shows which Latin letter gives which Greek one.  (See <a href="help:Typing in Greek">Typing in Greek</a>.)  With "English" chosen, the letter is an "A" and the field types what your keyboard types.</p>
+<p spacebelow=10>Here we are searching for all the Greek words which have "encourage" in their definitions.  (<i>This also finds "encouragement", because it contains the text "encourage".</i>)</p>
 <p spacebelow=10><img src="binfile:help/images/search-english-encourage.png"></p>
-<p spacebelow=10>Regardless of what you searched for, clicking on any of these lines will either take you to the Details screen for this word or add this word (or all the words in the list) to a vocabulary list.  Directly above the list of words, on the right, below the "Cancel" button, the program tells you what action a click will do.  By default, when you enter the Search screen, it says "Open in Details".  This means that when you click on any of these lines, it will bring that Greek word up in the Details screen, just the same as if you have clicked on the word while reading the Greek text.  In the screen below, we have clicked on the first line, "παράκλησις", which takes us to its Details screen.</p>
-<p spacebelow=10><img src="binfile:help/images/search-encourage.png"></p>
-<p spacebelow=10><i>Please see the <i>Details</i> section below for more information about the Details screen</i></p>
-<h3>Searching for Multiple Words in a Verse</h3>
-<p spacebelow=10>Until now, all our searches are for a single Greek word.  But you can also search for verses which have two words in them.  Let's use this function to find all the verses which have both "πατήρ" (father) and "υἱός" (son), them.  You access this function by clicking anywhere on the line where it says, "Open in Details".  This gives you a list of options for what happens when you click on a word in the search results.  Up until now clicking on a word did exactly what that line says, it opened that word in the Details page.  But if you click on that line you will see that you have some other options.  In this case, choose the line which says "Multi-Word Search".</p>
-<p spacebelow=10><img src="binfile:help/images/search-menu-multi-word.png"></p>
-<p spacebelow=10>The line which used to say "Open in Details" now says "Multi-Word Search".  We'll start typing in the search field like normal, typing "πατηρ".  When the word we want appears in our search results, we click on it like normal.  This time, however, the program does not take us to the Details page for this word. Instead, this word is "locked" in the search field, and we have another search field where we can search for a second word.</p>
-<p spacebelow=10><img src="binfile:help/images/search-first-word.png"></p>
-<p spacebelow=10>Now we start typing our second word, in this case "υιος".  (We don't have to type much.  Not many words in the New Testament begin with "υι".)</p>
-<p spacebelow=10><img src="binfile:help/images/search-second-word.png"></p>
-<p spacebelow=10>This time when you click the word in our search results, since you have already set the first word, you will be taken to a list of all the verses that have both these words (in any form) in them.  As you can see, there are 45 verses which have both the words.  (The two words you searched for are listed at the top of the page.)</p>
-<p spacebelow=10><img src="binfile:help/images/search-multiple-results.png"></p>
-<p spacebelow=10>Just like any list of verses, you can click on them to expand them and see the Greek text.  The two words which you selected will both be highlighted.  In the image below we have opened the first verse, Matthew 5:45, and are also showing the English translation as well.</p>
-<p spacebelow=10><img src="binfile:help/images/search-multiple-results-expanded.png"></p>
-<p spacebelow=10>Just like in any list of verses, you can click and hold an expanded verse to collapse it, or you can click on an expanded verse to open that verse within its book.  When you do so, every form of both words you searched for will be highlighted in the book.</p>
-<p spacebelow=10>In the image below, we have clicked on the first verse in the list, Matthew 5:45, and the program has opened the book of Matthew, and taken us that verse.  The words "πατηρ" and "υἱός" have been highlighted wherever they appear in the book.  (<i>Please note searching for two words will increase the time it takes to open the verse you clicked since the whole book must now be searched for every instance of two words rather than one.</i>)</p>
-<p spacebelow=10><img src="binfile:help/images/search-hilite-two-words.png"></p>
-<p spacebelow=10>If no verse in the Greek New Testament contains both these words, then the program will flash the message "No Matches".</p>
-<p spacebelow=10><img src="binfile:help/images/search-multiple-results-nomatches.png"></p>
-<p spacebelow=10>You can choose a different word from your search results or type a different second word.  If you wish to change the first word you selected, then click the word "Cancel" and everything you have entered will be removed, and you can start typing the first word again.</p>
-<h3>Adding Words to Vocabulary Lists</h3>
-<p spacebelow=10>You can also use the search function to put words into a Vocabulary group.  Imagine that we want to create a Vocabulary List of those same "ωμι" verbs we found before.  There are two ways to accomplish this.  We can add words directly to an existing group, or we can add all the words to the Vocabulary Creator page and then use them to create a new vocabulary group.</p>
-<p spacebelow=10>First let's make a new vocabulary list and then group that we will use to study these words.  On the main vocabulary page, create a new vocabulary list called "MI Verbs".  Click the "Edit" button in the upper right to put the page into EDIT mode, then click the PLus sign ("+") in the upper left and choose "Create New List".  In the dialog box that appears, enter "MI Verbs" and press the "Create" button.  Finally press the "Done" button in the upper right to take the page out of EDIT mode.  Now we have a new vocabulary list called "MI Verbs".</p>
-<p spacebelow=10><img src="binfile:help/images/search-add-new-list.png"></p>
-<p spacebelow=10>Click on that line, "MI Verbs", to view the vocabulary groups.  This page is empty, of course, since it's a new list.  Let's create a new empty group in our new empty list.  Just like on the main Vocabulary page, click the "Edit" button, then click the "+" that appears in the upper left, and choose "Create New Group" from the drop-down menu that appears.  This takes us to the Vocabulary Creator page.  Immediately click the "Save" button in the upper right.  When the program asks you if you'd like to create an empty group, choose "Yes".  Now we are returned to the vocabulary groups page and we have a new empty group at the top.</p>
-<p spacebelow=10><img src="binfile:help/images/search-add-empty-group.png"></p>
-<p spacebelow=10>Click the "Edit" button again and then click the "New Empty Group" line to rename it.  Call it "ΩΜΙ Verbs".  Click the "Rename" button, and then click the "Done" button in the upper right.  Now we have an empty group called "ΩΜΙ Verbs".  (See the section "Creating Vocabulary" on the "About" page for more detailed instructions on creating new lists and groups.)</p>
-<p spacebelow=10><img src="binfile:help/images/search-add-new-group.png"></p>
-<p spacebelow=10>Now click the star outline on the right side of the "ΩΜΙ Verbs" line.  The star will become solid.  This means that we can now add words directly to this vocabulary group.  (See the section "Editing Vocabulary" on the "About" page for more information on starring groups so you can add words directly to them.)</p>
-<p spacebelow=10><img src="binfile:help/images/search-add-starred.png"></p>
-<p spacebelow=10>Go back to the Search page.  Redo the search for "ωμι" verbs if you need to.  Once you've done the search, click anywhere on the line where it says, "Open in Details" and it will present you with a list of options for what happens when you click on a word in the search results.</p>
+<p spacebelow=10>The circled X at the end of the field clears it, so you can start a new search.</p>
+<h3>What Tapping a Result Does</h3>
+<p spacebelow=10>Tap a result to go to that word's Details page, just as if you had tapped the word while reading.  (See <a href="help:Word Details">Word Details</a>.)  The blue words at the right of the line above the results say what a tap does: "Open in Details".  Tap them for the other choices.</p>
 <p spacebelow=10><img src="binfile:help/images/search-show-options.png"></p>
-<p spacebelow=10>In this case we will choose the bottom option, "Add All Words to Vocabulary", because we want to do exactly that - add all the words.  But you could also choose "Add Word to Vocabulary" and then whichever line you clicked on, that word would be added rather than all the words in the list.  The line above the search results will show you that you have chosen this option.</p>
-<p spacebelow=10><i>Please note that this option always resets to "Open in Details" every time you enter the Search page.  So if you exit this page and then return to it, your search results will still be there, but you'll need to choose again what happened when you click on a line if you don't want to go to the details page of that word.</i></p>
-<p spacebelow=10>Now when you click on any word in the list, instead of the going to "Details" page for that word, you will see a drop-down menu where you choose which vocabulary lists to add these words to.</p>
+<ul><li><b>Open in Details</b>: a tap opens the word's Details page.</li>
+<li><b>Add Word to Vocabulary</b>: a tap adds the word you tap to a vocabulary group.</li>
+<li><b>Add All Words to Vocabulary</b>: a tap adds every word in the results to a vocabulary group.</li></ul>
+<p spacebelow=10>See "Adding Words to Vocabulary" below.</p>
+<h3>Sorting the Results</h3>
+<p spacebelow=10>At first the results are in Greek alphabetical order, which the sort icon at the right of the page shows ("A" to "Ω" with an arrow).  Tap the sort icon to choose another order: alphabetically by the Greek word, ascending or descending, or by the number of times the word appears in the Greek New Testament ("Count"), ascending or descending.</p>
+<p spacebelow=10><img src="binfile:help/images/search-show-sort.png"></p>
+<p spacebelow=10>Tap a line, and the results are sorted again at once.  The sort works the same way in Basic and Advanced Search.</p>
+<h3>Advanced Search</h3>
+<p spacebelow=10>Tap the "Advanced" button to switch to Advanced Search.  Advanced Search is for Greek only.  What you typed stays in the field (if it was Greek), and the search runs again with the advanced choices.</p>
+<p spacebelow=10><img src="binfile:help/images/search-advanced.png"></p>
+<p spacebelow=10>The options are:</p>
+<ul><li><b>Words / Forms</b>: "Words" searches the dictionary words.  "Forms" searches every form of every word that is found in the New Testament.</li>
+<li><b>One Word / Two Words</b>: "Two Words" finds the verses which contain two words you choose (see below).</li>
+<li>The blue words at the right ("Begins With") choose <b>where in the word</b> to look.</li></ul>
+<p spacebelow=10>To go back to Basic Search, tap the "Basic" button (or the back arrow).</p>
+<h3>Words and Forms</h3>
+<p spacebelow=10>For example, "ηλθον" finds nothing among the "Words", because it is not the dictionary form of a word.  But with "Forms" chosen, it finds "ἦλθον", and shows that it is a form of "ἔρχομαι".  Each form shows its dictionary word and how it is parsed.</p>
+<p spacebelow=10><img src="binfile:help/images/search-hlthon-form.png"></p>
+<h3>Where in the Word</h3>
+<p spacebelow=10>Tap the blue words to choose where in the word the letters you type must be.</p>
+<p spacebelow=10><img src="binfile:help/images/search-text-options.png"></p>
+<ul><li><b>Begins With</b>: the word begins with the letters.</li>
+<li><b>Appears Anywhere</b>: the letters are anywhere in the word (including the beginning and the end).</li>
+<li><b>Ends With</b>: the word ends with the letters.</li>
+<li><b>Wildcard Search</b>: you decide exactly what you look for (see below).</li></ul>
+<p spacebelow=10>For example, "βαλ" with "Begins With" finds four words, but with "Appears Anywhere" it finds many more, because it also finds every compound of "βάλλω".</p>
+<p spacebelow=10>So if you were studying the athematic "μι" verbs, you could use "Ends With" to discover that there are ten "ωμι" verbs in the Greek text, "δίδωμι" and nine compounds of it.</p>
+<p spacebelow=10><img src="binfile:help/images/search-wmi-ends.png"></p>
+<h3>Wildcard Search</h3>
+<p spacebelow=10>With "Wildcard Search" you type into the search field as usual, but there are two "special" characters you can use.  (<i>They work only in a Wildcard Search; any other search ignores them.  The keyboard map shows them.</i>)</p>
+<p spacebelow=10>The question mark ("?") matches any letters, of any length (including no letters at all).  Imagine that we want to find all the "μι" verbs which begin with the prefix "απο".  (We'll just use "απ", since the "ο" disappears before vowels.)  Type "απ?μι": this finds every word which begins with "απ" and ends with "μι".</p>
+<p spacebelow=10>But we also know that the "π" in "απο" becomes a "φ" before a vowel with a rough breathing.  Our search doesn't catch words that begin with "αφ".  We could search for "α?μι", but that also finds words which begin with neither "απ" nor "αφ", like "ἀνίημι".</p>
+<p spacebelow=10>What we want is words which begin EITHER with "απ" or "αφ".  For that we use the brackets "[ ]".  The letters inside the brackets are tried one at a time, keeping the rest of the search the same.  So "α[πφ]?μι" means "απ?μι" or "αφ?μι".</p>
+<p spacebelow=10><img src="binfile:help/images/search-wildcard.png"></p>
+<p spacebelow=10>You can use brackets only once in a search: "α[πφ]?[ηι]μι" finds nothing.  But you can use as many question marks as you like.  For example, "β?α?λ" finds every word which begins with "β" and has an "α" and then a "λ" somewhere after it.</p>
+<h3>Verses with Two Words</h3>
+<p spacebelow=10>To find all the verses which contain two words, for example "πατήρ" (father) and "υἱός" (son), tap "Two Words".  The line above the results now says "Tap the First Word".</p>
+<p spacebelow=10>Type the first word ("πατηρ"), and tap it in the results.</p>
+<p spacebelow=10><img src="binfile:help/images/search-first-word.png"></p>
+<p spacebelow=10>The word you tapped is now held at the start of the field, with an "×", and the field is ready for the second word.  The line above the results says "Find Verses with Both".  Type the second word ("υιος"; you need not type much: not many words begin with "υι").</p>
+<p spacebelow=10><img src="binfile:help/images/search-second-word.png"></p>
+<p spacebelow=10>Tap the second word in the results, and a list of every verse which contains both words (in any of their forms) opens.  There are 45 such verses.  The two words are the title of the page.</p>
+<p spacebelow=10><img src="binfile:help/images/search-multiple-results.png"></p>
+<p spacebelow=10>This list works like any list of occurrences (see <a href="help:Word Details">Word Details</a>): tap a verse to read it, with both words highlighted, and tap "Jump to Verse" to open it in its place on the Read page.</p>
+<p spacebelow=10><img src="binfile:help/images/search-multiple-results-expanded.png"></p>
+<p spacebelow=10>On the Read page, every verse which has both these words in it will have the two words highlighted within it.</p>
+<p spacebelow=10><img src="binfile:help/images/search-hilite-two-words.png"></p>
+<p spacebelow=10>If no verse contains both words, the program tells you "No Matches", and you can choose another second word.  To change the first word, tap the "×" beside it: it is removed and you can choose the first word again.  Tap "One Word" to go back to ordinary searches.</p>
+<h3>Adding Words to Vocabulary</h3>
+<p spacebelow=10>You can use the Search page to put words into a vocabulary group.  Imagine that we want to study those same ten "ωμι" verbs.  There are two ways: add the words directly to a vocabulary group which you have "starred", or put them in the "Bulk Add" field of the Vocabulary Creator page and make a new group from them there.</p>
+<p spacebelow=10>To add words directly to a group, you first need a group with a star.  On the Vocabulary page, make a new list (we called ours "MI Verbs") and, in it, a new empty group (we renamed ours "ΩΜΙ Verbs").  Then tap the star outline at the right of the group, so that the star is filled in.  (See <a href="help:Creating Vocabulary">Creating Vocabulary</a> and <a href="help:Editing Vocabulary">Editing Vocabulary</a> for how to make lists and groups and how to star a group.)</p>
+<p spacebelow=10><img src="binfile:help/images/search-add-starred.png"></p>
+<p spacebelow=10>Go back to the Search page and do the search again if you need to.  Tap "Open in Details" above the results and choose "Add All Words to Vocabulary".  (Or choose "Add Word to Vocabulary" to add only the word you tap.)  The line above the results now shows your choice.</p>
+<p spacebelow=10><i>Please note that this choice goes back to "Open in Details" every time the app starts.</i></p>
+<p spacebelow=10>Now when you tap any word in the results, instead of going to the Details page, you see a list of the places you can add the words to.</p>
 <p spacebelow=10><img src="binfile:help/images/search-add-dropdown.png"></p>
-<p spacebelow=10>The first line always says, "Vocabulary Bulk Add List".  We can place the words there and deal with them later if we like.  (See below.)  But all the other lines are vocabulary groups you have "starred" so that you can add words directly to them.  In this case we see the "ΩΜΙ Verbs" group we just created, and another group we have also starred labeled "My Custom Group".  Choose the "ΩΜΙ Verbs" line, and the program will add <i>all</i> the words to that vocabulary group.</p>
-<p spacebelow=10><img src="binfile:help/images/search-word-added.png"></p>
-<p spacebelow=10>We can confirm this by going back to the main Vocabulary page and clicking on the "MI Verbs" line to view the vocabulary groups in this list.  Here we see that the "ΩΜΙ Verbs" group now has 10 words in it as seen by the button which says "Examine 10 words".</p>
+<p spacebelow=10>The first line, "Vocabulary Bulk Add List", is always the Bulk Add field (see below).  All the other lines are vocabulary groups you have starred (in the picture, "Cool Words in Mark" is starred too).  Tap the "ΩΜΙ Verbs" line, and the program adds <i>all</i> the words to that group.  On the Vocabulary page, the "ΩΜΙ Verbs" group of the "MI Verbs" list now has 10 words in it, as its button "Examine 10 Words" shows.</p>
 <p spacebelow=10><img src="binfile:help/images/search-add-group-filled.png"></p>
-<p spacebelow=10>As noted above, if we have not starred a group to add the words to, we can put them into the "Bulk Add" field on the Vocabulary Creator page.  Now when you go create a new Vocabulary Group (or edit an existing one), you'll see all the words you added in the "Bulk Add" item.  (They are added in the same order they appeared on the Search screen.)</p>
+<p spacebelow=10>If you have not starred a group, choose the Bulk Add line.  The words go into the "Bulk Add" field on the Vocabulary Creator page, in the same order they had on the Search page.  The next time you create a new vocabulary group (or edit one), you find them in its "Bulk Add" tab.</p>
 <p spacebelow=10><img src="binfile:help/images/search-words-in-field.png"></p>
-<p spacebelow=10>When you click the "Add Words" button, the program will look them up in the dictionary and place them in the vocabulary list below.</p>
-<p spacebelow=10><img src="binfile:help/images/search-words-in-list.png"></p>
-<p spacebelow=10>Now you can save them into an existing vocabulary group or use them to make a new one.  (See the sections on "Creating Vocabulary" and "Editing Vocabulary" on the "About" page for more detailed instructions on creating new groups and editing existing ones.)</p>
+<p spacebelow=10>Tap the "Add Words" button, and the program looks the words up in the dictionary and puts them in the list of words below.  Now you can save them as a new vocabulary group, or add them to the group you are editing.  (See <a href="help:Creating Vocabulary">Creating Vocabulary</a> and <a href="help:Editing Vocabulary">Editing Vocabulary</a>.)</p>

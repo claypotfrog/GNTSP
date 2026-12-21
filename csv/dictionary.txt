@@ -1492,7 +1492,7 @@
 κραταιόω	verb	κραταιοω	κραταιόω	I strengthen, confirm, grow strong	4	2901
 κραυγάζω	verb	κραυγαζω	κραυγάζω	I cry aloud, shout	9	2905
 κραυγή	noun	κραυγη	κραυγή, ῆς, ἡ	a shout, clamor, outcry	6	2906
-κρείττων	adjective	κρειττων	κρείττων/κρείσσων (ονος), ον	stronger, more excellent	19	2909
+κρείττων	adjective	κρειττων,κρεισσων	κρείττων/κρείσσων (ονος), ον	better/best, more/most excellent	19	2909
 κρεμάννυμι	verb	κρεμαννυμι	κρεμάννυμι	I hang up, suspend<cr>(mid/pass - κρέμαμαι)	7	2910
 κρημνός	noun	κρημνοσ	κρημνός, οῦ, ὁ	a crag, precipice	3	2911
 κριθή	noun	κριθη	κριθή, ῆς, ἡ	barley	1	2915
@@ -1990,7 +1990,7 @@
 οἰνοπότης	noun	οινοποτησ	οἰνοπότης, ου, ὁ	an excessive wine-drinker	2	3630
 οἰνοφλυγία	noun	οινοφλυγια	οἰνοφλυγία, ας, ἡ	drunkenness	1	3632
 οἴκημα	noun	οικημα	οἴκημα, ατος, τό	a prison	1	3612
-οἶδα	verb	οιδα	οἶδα	I know, remember	296	1492
+οἶδα	verb	οιδα	οἶδα	I know, remember	320	1492
 οἶκος	noun	οικοσ	οἶκος, ου, ὁ	a house, household	113	3624
 οἶμαι	verb	οιμαι	οἶμαι	I think, suppose	3	3633
 οἶνος	noun	οινοσ	οἶνος, ου, ὁ	wine	34	3631
@@ -5146,7 +5146,7 @@
 ὁπλίζω	verb	οπλιζω	ὁπλίζω	I arm, equip	1	3695
 ὁποῖος	relative pronoun	οποιοσ	ὁποῖος, α, ον	of whatever kind or manner	5	3697
 ὁπότε	conjunction	οποτε	ὁπότε	when	1	3698
-ὁράω	verb	οραω	ὁράω	I see, look upon, experience	476	3708
+ὁράω	verb	οραω	ὁράω	I see, look upon, experience	452	3708
 ὁρίζω	verb	οριζω	ὁρίζω	I appoint, ordain, declare	8	3724
 ὁρατός	adjective	ορατοσ	ὁρατός, ή, όν	visible	1	3707
 ὁρκίζω	verb	ορκιζω	ὁρκίζω	I adjure by, charge solemnly by	2	3726

@@ -1,112 +1,64 @@
-<p spacebelow=10>When you click on a particular word, either while reading the Greek text or in the Search screen, you are taken to that word's details page.  Here you see and can edit the details about this word and its use in the Greek text.</p>
+<p spacebelow=10>When you tap a word's box while reading the Greek text, or a word in the results on the Search page, you go to that word's Details page.  Here you see, and can edit, the details of this word and its use in the Greek text.  The word's dictionary entry is the page's title.</p>
 <p spacebelow=10><img src="binfile:help/images/details-logos.png"></p>
-<p spacebelow=10>All words will have at least the six rows you see in the above image: part of speech and definition, number of occurrences in the Greek text, number of different forms this word can be found in the Greek text, and any notes that you have added to this word.  (Notes are entirely personal; there are none to begin with in the database.)  Finally there is a link to add this word to a Vocabulary list and a link to look up the word on different websites.</p>
-<p spacebelow=10>You can click on all these lines either to edit them or to get more information.</p>
-<p spacebelow=10>If you click on the first line containing the definition, you are taken to a screen where you can edit the gloss.</p>
+<p spacebelow=10>Every word has at least the six rows you see above: its part of speech and definition, the number of times it occurs in the Greek text, the number of different forms in which it is found, your note on the word ("Add note" until you write one), a link to add the word to a vocabulary group, and a link to look the word up on websites.  (Notes are entirely personal; there are none to begin with.)</p>
+<p spacebelow=10>You can tap any of these rows, either to edit it or to see more.</p>
+<h3>Editing the Definition and Notes</h3>
+<p spacebelow=10>Tap the first row, with the definition, and a box opens where you can edit the gloss.</p>
 <p spacebelow=10><img src="binfile:help/images/details-gloss.png"></p>
-<p spacebelow=10>The field has an "A" in the upper right corner and the Greek keyboard indicator directly above it is not enabled. Both of these indicate that the built-in Greek keyboard is turned off.</p>
-<p spacebelow=10>You can enable the Greek keyboard by clicking on the keyboard indicator. (<i>On desktops, you can also press the TAB key to switch keyboards.</i>)</p>
+<p spacebelow=10>The field has an "A" in its upper right corner, which shows that you are typing with your device's own keyboard.  Tap the "A" to switch to the app's built-in Greek keyboard: it becomes an "Ω".  Tap the "Ω" to switch back.  (Press and hold the "Ω" to see the Greek keyboard map.  See <a href="help:Typing in Greek">Typing in Greek</a>.)</p>
 <p spacebelow=10><img src="binfile:help/images/details-gloss-greek.png"></p>
-<p spacebelow=10>The indicator lights up, and the "A" changes to "Ω" showing that the Greek keyboard is enabled.  See "Typing in Greek" on the "About" page for detailed information of how to use the built-in Greek keyboard</p>
-<p spacebelow=10>If you make changes to the definition, click the "Save" button in the upper right to save the new definition and return to the Details screen where you will see the new gloss you just entered.  Click the back arrow in the upper left to return to the Details screen without saving any changes.</p>
-<p spacebelow=10>In the same way, you can click on the Notes line to enter or edit a note about the word.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos-note.png"></p>
-<p spacebelow=10>Like the definition screen, you can type your notes in Greek by enabling the Greek keyboard.  And like the definition screen, click the Save link to save the note and return to the Details screen where you will see the note you just entered or click the back arrow in the upper left to return to the Details screen without saving any changes you may have made.</p>
-<p spacebelow=10>If the word is a verb, then below the definition line will be a line for the principal parts of the verb.</p>
+<p spacebelow=10>Tap "Accept" to save the new definition, or "Cancel" to leave it as it was.  The new gloss is used everywhere in the app.</p>
+<p spacebelow=10>In the same way, tap the note row ("Add note") to write or edit a note about the word.  You can type the note in Greek by switching on the Greek keyboard.  Your note then appears on this page and in the vocabulary review.</p>
+<h3>Principal Parts</h3>
+<p spacebelow=10>If the word is a verb, then below the definition is a row for the principal parts of the verb.</p>
 <p spacebelow=10><img src="binfile:help/images/details-lego.png"></p>
-<p spacebelow=10>The database includes the principal parts for all verbs appearing seven or more times in the Greek text.  The six principal parts are arranged in the traditional order of present, future active, aorist active, perfect active, perfect middle, aorist passive.  In addition, the imperfect will be in parenthesis after the present.  If there are multiple forms attested for that tense, then they will be separated by a slash (/).</p>
+<p spacebelow=10>The database includes the principal parts for all verbs appearing seven or more times in the Greek text.  The six principal parts are arranged in the traditional order of present, future active, aorist active, perfect active, perfect middle, aorist passive.  In addition, the imperfect is in parentheses after the present.  If there are several forms attested for one tense, they are separated by a slash (/).</p>
 <p spacebelow=10>Please note that only forms which are attested in the Greek text are included in the principal parts.  For example, "λύω" has no perfect active forms in the Greek text, so there is no perfect active principal part listed.  Elsewhere in Greek literature, however, "λέλυκα" is the perfect active form of "λύω".</p>
 <p spacebelow=10><img src="binfile:help/images/details-luw-parts.png"></p>
-<p spacebelow=10>Clicking on the Principal Parts line takes you to the screen where you can add or edit the principal parts.  (<i>Note that on this screen, unlike the others, the Greek keyboard is enabled by default.  But you can disable it by clicking on the keyboard indicator above the right corner of the field.</i>)</p>
-<p spacebelow=10><img src="binfile:help/images/details-lego-parts.png"></p>
-<p spacebelow=10>This screen operates just like the "Edit Definition" and "Edit Note" screens.  Press the Save link to save your changes; press the back arrow to cancel and return to the details screen.</p>
-<p spacebelow=10>Back in the Details screen, we see that there are 330 occurrences of the word "λόγος" (in any form) in the Greek text.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos.png"></p>
-<p spacebelow=10>Clicking on the "Occurrences" line of the Details screen will take you to screen that lists every verse where this word appears (in any form).</p>
+<p spacebelow=10>Tap the principal parts row to add or edit them, in a box like the definition box.  (<i>In this box the Greek keyboard is on from the start; tap the "Ω" to turn it off.</i>)</p>
+<h3>Occurrences</h3>
+<p spacebelow=10>Tap the "occurrences" row to see a list of every verse in which this word appears (in any form).</p>
 <p spacebelow=10><img src="binfile:help/images/details-logos-occurrences.png"></p>
-<p spacebelow=10>Here we see that the word "λόγος" appears (in all its forms) in 318 verses in the Greek text.  Clicking on any of these lines will display the text of the verse with the occurrences of the word highlighted.</p>
+<p spacebelow=10>The second row of the header shows how many verses there are: the word "λόγος" appears in 318 verses.  (A verse in which the word appears more than once says so, for example "Matthew 12:37 (2 times)".)  Tap a verse to open it and read its text, with the word highlighted.  Tap it again to close it.</p>
 <p spacebelow=10><img src="binfile:help/images/details-logos-show-verse.png"></p>
-<p spacebelow=10>You can also display the text of all the verses by clicking on the arrow in the box in the upper-right.  (<i>The Plus sign you just clicked on will change to Minus.  Click on the Minus to hide the text of all the verses.</i>)</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos-show-all-verses.png"></p>
-<p spacebelow=10>If you would like to see the English translation of the verse from the Lexham English Bible (LEB) along with the Greek text, then click the switch (or the text itself) on the right above the verses which says "Show English Verses".</p>
-<p spacebelow=10><img src="binfile:help/images/details-show-eng-verses-click.png"></p>
-<p spacebelow=10>In the image below, the "Show English Verses" switch is On (highlighted in yellow), and so we see both the Greek text and the LEB text for each verse when we expand the lines.</p>
-<p spacebelow=10><img src="binfile:help/images/details-eng-verses-shown.png"></p>
-<p spacebelow=10>Clicking on the "Show English Verses" switch toggles the display of any expanded verses immediately.  You do not need to refresh anything.</p>
-<p spacebelow=10>If you wish to hide the verse text of any particular line, press and hold anywhere on the verse until the verse text closes.</p>
-<p spacebelow=10>If you click normally on any line with the verse text showing, the program will take you to the Read screen with that book open to that chapter and verse.  All occurrences of the word you were examining in the Details screen (in any form) will be highlighted throughout the book. (You can remove the highlights by pressing and holding anywhere on the Greek Text.)</p>
-<p spacebelow=10>Moreover, in the upper left corner of the Read screen next to the bookmarks icon, the back arrow will now be highlighted indicating that you can click on it.  Clicking on this arrow will return you to the Occurrences screen.  The arrow will remained enabled until you click on another word in the Greek text and examine that word.</p>
-<p spacebelow=5><img src="binfile:help/images/read-with-back.png"></p>
-<p spacebelow=10>From the Occurrences screen, you can return to the Details screen by pressing the back arrow in the upper left.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos.png"></p>
-<p spacebelow=10>Below the Occurrences lines, we see that the word "λόγος" has eight different forms attested in the Greek text.  Clicking on that link will bring up a screen where you can see all the different grammatical forms in which that word appears in the Greek text.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos-forms.png"></p>
-<p spacebelow=10>You can then click on any of these different forms to bring up the Occurrences screen again, but this time showing you only verses where that particular form of the word appears.  As you can see here, although the word "λόγος" appears in 318 verses in all its form, it only appears in nine verses in the genitive plural, "λόγων".  The form that you are looking at appears at the top of the screen followed by its dictionary head-word in parenthesis.</p>
-<p spacebelow=10>You can also see in this image that "λόγων" appears twice in Matthew 12:37.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos-gen-pl.png"></p>
-<p spacebelow=10>Just like in the Occurrences screen, you can click on any of these lines to show the verse with that form highlighted.  You hide the text by pressing and holding on the verse until the verse text closes.</p>
-<p spacebelow=10><img src="binfile:help/images/details-logos-gen-pl-verse.png"></p>
-<p spacebelow=10>Clicking normally on the line will take you back to the Read screen with that book open to that chapter and verse.  Click on the back arrow to return to the Details screen.</p>
-<p spacebelow=10>Just to the right of the "Show English Verses" button, you can also see three small ellipses buttons.  If you click on these, it will bring up a drop-down menu which shows you every book in which this word (or form) appears along with a count of the total number of times that word (or form) appears in the book.</p>
+<p spacebelow=10>The "Show English" switch shows the English translation (LEB) under the Greek text of every open verse.  Turn it off to see only the Greek.  The "+" button at the right opens every verse in the list at once (it then becomes a "-", which closes them all).</p>
+<p spacebelow=10>To read the verse in its place, tap the "Jump to Verse" button under the verse text.  The Read page opens at that verse, in the language you were reading (Greek or English), and every form of the word is highlighted throughout the book (see <a href="help:Words in the Greek Text">Words in the Greek Text</a>).  The back arrow brings you back to the list of occurrences, just where you left it.</p>
+<p spacebelow=10>The three dots beside the "Show English" switch open a list of every book in which the word appears, with the number of times it appears there.</p>
 <p spacebelow=10><img src="binfile:help/images/occurrences_dropdown.png"></p>
-<p spacebelow=10>Initially the list is sorted in the order the Biblical books appear.  (Hence that first column is bold.)  But you can click on the header where it says "Total #" to sort the list by books which have the most occurrences.</p>
-<p spacebelow=10><img src="binfile:help/images/occurrences_dropdown_totals.png"></p>
-<p spacebelow=10>Now the list is in order of which books have the most occurrences (and that total is bold).</p>
-<p spacebelow=10>Clicking on any of these lines in the menu will take you the first occurrence of that book.  In the image below we have clicked on "Hebrews" and so the first verse of Hebrews in which this word appears is at the top of the display.</p>
-<p spacebelow=10><img src="binfile:help/images/occurrences_dropdown_hebrews.png"></p>
-<p spacebelow=10>Back on the Details screen, the second to the last line is a link which says, "Add word to vocabulary".</p>
-<p spacebelow=10><img src="binfile:help/images/details-add-to-vocab.png"></p>
-<p spacebelow=10>Clicking this line brings up a drop-down menu which allows you to add the word to a Vocabulary list.</p>
+<p spacebelow=10>At first the books are in their Biblical order.  Tap the header "Total #" to sort the list by the books with the most occurrences.  Tap a book to jump to its first occurrence in the list.</p>
+<h3>Forms</h3>
+<p spacebelow=10>Back on the Details page, the "forms" row shows how many different forms of the word appear in the Greek text: "λόγος" has eight.  Tap it to see them all, set out by their grammatical form.</p>
+<p spacebelow=10><img src="binfile:help/images/details-logos-forms.png"></p>
+<p spacebelow=10>Tap any form to see the list of verses which contain that particular form, which works just like the list of occurrences.  For example, although "λόγος" appears in 318 verses in all its forms, it appears in only nine verses in the genitive plural, "λόγων".  The form you are looking at is the title of the page.</p>
+<h3>Adding the Word to Vocabulary</h3>
+<p spacebelow=10>The row "Add word to vocabulary" opens a list of places you can add this word to.</p>
 <p spacebelow=10><img src="binfile:help/images/details-dropdown.png"></p>
-<p spacebelow=10>The first line of the list always says, "Bulk Add Field".  Choosing this line will place the word in the "Bulk Add" field on the Vocabulary Creator page where you can decide what vocabulary group to add it to later.</p>
-<p spacebelow=10><img src="binfile:help/images/details-word-added.png"></p>
-<p spacebelow=10>But all the other lines in this list are vocabulary groups which you have "starred" and marked so you can add words directly to them from the Details page (the page we are on) or the Search page.  In the above example, we have only marked one group, "My Custom List", as being a group we want to add words to directly.  If we choose that line, this word will be added to that group.</p>
-<p spacebelow=10>If you decide not to add the word to any list, simply click anywhere outside the drop-down menu, and it will disappear.</p>
-<p spacebelow=10><i>See the section "Adding words from the Details and Search screens" in the "Editing Vocabulary" section on the "About" page for more information on how to "star" vocabulary groups.</i></p>
-<p spacebelow=10>Finally, the last line on the Details page is always a link which allows you to look up this word in a number of online websites.  Here's the line as we've seen it for the "λόγος" entry.</p>
-<p spacebelow=10><img src="binfile:help/images/details_lookup_logos.png"></p>
-<p spacebelow=10>If you click on this line, you will be presented with a list of websites where you can examine this word in more detail.</p>
+<p spacebelow=10>The first line is always "Bulk Add Field".  Choosing it places the word in the "Bulk Add" field of the Vocabulary Creator page, where you can decide later which vocabulary group to put it in.  Every other line is a vocabulary group you have "starred" so that you can add words to it directly from here or from the Search page.  Tap a group, and the word is added to it.  Tap anywhere outside the list to close it without adding the word.</p>
+<p spacebelow=10><i>See "Adding words from the Details and Search pages" in <a href="help:Editing Vocabulary">Editing Vocabulary</a> for how to "star" vocabulary groups.</i></p>
+<h3>Looking the Word Up Online</h3>
+<p spacebelow=10>The last row is always a link which lets you look up this word on a number of websites.  Tap it to see the list of sites.</p>
 <p spacebelow=10><img src="binfile:help/images/details_lookup_dropdown.png"></p>
-<p spacebelow=10>Clicking on any of these lines will open your web browser and take you to the entry for this word in that website.  In the image below, we've clicked on the second line, "Blue Letter Bible", and the program has opened the entry for "λόγος" on the Blue Letter Bible site.</p>
-<p spacebelow=10><img src="binfile:help/images/details_BBB_logos.png"></p>
-<p spacebelow=10>By default, all the websites are enabled, but you can enable and disabled them as you wish as well as rearrange the order that the sites are presented to you.  (Disabled sites do not appear in the list of "Lookup" sites.)</p>
-<p spacebelow=10>Click on the gear icon in the upper right to open the Settings dialog box.</p>
+<p spacebelow=10>Tap a site, and your web browser opens at the entry for this word on that site.</p>
+<p spacebelow=10>You can choose which sites are in the list, and their order, in the Settings.  Tap the About icon in the navigation bar at the bottom of the screen, and then tap "Greek Word Lookups".</p>
+<p spacebelow=10><img src="binfile:help/images/lookups-settings.png"></p>
+<p spacebelow=10>Tap "Lookup Sites" to bring up the list of sites.</p>
 <p spacebelow=10><img src="binfile:help/images/details_lookup_settings.png"></p>
-<p spacebelow=10>As noted, all the sites are enabled.  But click on the name of a site or on the switch to the left of the name to enable or disable that site.  When they are disabled, the switch and the name both become gray.  In the image below we have clicked on the switches for "Wiktionary" and "BibleHub".  You can see that they are now grayed out.</p>
-<p spacebelow=10><img src="binfile:help/images/details_lookup_disabled.png"></p>
-<p spacebelow=10>Click "Done" to close the Settings dialog box and now click again on the last line which says "Lookup 'λόγος, ου, ὁ'".  Now you see that the two entries we disabled no longer appear in the list of "Lookup" sites.</p>
-<p spacebelow=10><img src="binfile:help/images/details_lookup_shortlist.png"></p>
-<p spacebelow=10>Go back to the Setting dialog box (click on the gear icon), and notice the three gray lines on the right side of each website name.  These are drag bars that allow you rearrange the order of the lines.  Click on the bars and then drag the websites into the order you want them to appear when you click to look up a word.</p>
-<p spacebelow=10>In the image below, we have re-enabled "BibleHub" by clicking on the switch to the left of the name, and we have dragged it to the top of the list.</p>
-<p spacebelow=10><img src="binfile:help/images/details_lookup_moved.png"></p>
-<p spacebelow=10>Now again if we click "Done" to return to the Details page, and then click the last line, the drop-down list of websites appears in the order we specified.</p>
-<p spacebelow=10><img src="binfile:help/images/details_lookup_reordered.png"></p>
-<p spacebelow=10>Now open up the Settings dialog again and notice the field in the lower left which says "Blue Letter Bible Version".  The Blue Letter Bible website allows you to specify which translation it uses when it shows you all the verses which contain this word.  By default, this is set to "NIV", but you can change it to any translation which the Blue Letter Bible supports.</p>
-<p spacebelow=10>Click on the word "NIV" to bring up the list of English translations that are available at the Blue Letter Bible site.</p>
+<p spacebelow=10>At first all the sites are on.  Tap a site's name or its switch to turn it off or on.  A site which is off is gray, and it does not appear in the list of lookup sites.</p>
+<p spacebelow=10>The three gray bars at the right of each site let you change the order: press and hold the bars and drag the site up or down.  The list of lookup sites then appears in the order you set.  Tap "Done" to close the list.</p>
+<p spacebelow=10>If you leave only one site on, the last row of the Details page names that site, for example "Lookup in 'Blue Letter Bible'", and tapping it goes straight to that site without showing a list.</p>
+<p spacebelow=10>The other row in "Greek Word Lookups", "Bible Version (Blue Letter Bible)", sets which English translation the Blue Letter Bible website uses when it shows you the verses which contain the word.  At first it is the NIV.  Tap the row to choose another translation from the list.</p>
 <p spacebelow=10><img src="binfile:help/images/details_BBB_versions.png"></p>
-<p spacebelow=10>As you see the "New International Version" (NIV) is highlighted because it is presently selected.  But we can change that to whatever version we wish.</p>
-<p spacebelow=10>Let's say that we want to use the "English Standard Version" (ESV) as our translation when we lookup words at the Blue Letter Bible site.  Click on the line which says "English Standard Version".</p>
-<p spacebelow=10><img src="binfile:help/images/details_choose_ESV.png"></p>
-<p spacebelow=10>The menu closes, and you see that below the "Blue Letter Bible Version" line it says "ESV".  From now on, when we look up words on the Blue Letter Bible website, the verses will be drawn from the ESV.</p>
-<p spacebelow=10><img src="binfile:help/images/details_BBB_ESV.png"></p>
-<p spacebelow=10>Since this item only has effect when you examine a word at the Blue Letter Bible site, if you disable that site, then this item cannot be accessed.  In the image below, we have disabled the "Blue Letter Bible" line, and so the "ESV" line is grayed out and cannot be clicked on.</p>
-<p spacebelow=10><img src="binfile:help/images/details_BBB_disabled.png"></p>
-<p spacebelow=10>But if you re-enable the "Blue Letter Bible" line, then you can again alter this choice.</p>
-<p spacebelow=10>Now go back into the Settings and disable all the lines except the Blue Letter Bible, then close the Settings dialog box.  Notice that the last line on the page has changed.  Instead of saying "Lookup 'λόγος, ου, ὁ'" as it did before, it now says, "Lookup in 'Blue Letter Bible'".</p>
-<p spacebelow=10><img src="binfile:help/images/details_one_lookup.png"></p>
-<p spacebelow=10>Now whenever you click on this line, it will take you directly to this word at the Lookup site you have selected.  So if you only enable one site where you wish to lookup words, This line will always specify that site, and clicking on this line will always go directly to that site without presenting you a drop-down list with only one option in it.</p>
+<p spacebelow=10>The translation you are using is highlighted.  Tap another one, and from then on the Blue Letter Bible shows its verses from that translation.  (This row matters only for the Blue Letter Bible, so it is grayed out while that site is turned off.)</p>
 <h3>Logeion iOS App</h3>
-<p spacebelow=10>If you are on an iOS device, you will have one other option for word lookups.  The Logeion Website is also available as an iOS app.  If you have the Logeion iOS app installed, when you click to look up a word, you will see the additional option, "Logeion iOS App".</p>
+<p spacebelow=10>If you are on an iOS device, you have one other option for word lookups.  The Logeion website is also available as an iOS app.  If you have the Logeion iOS app installed, the list of lookup sites has one more line, "Logeion iOS App".</p>
 <p spacebelow=10><img src="binfile:help/images/details_lookup_ios.png"></p>
-<p spacebelow=10>If you are on an iOS device and you do not see the "Logeion iOS App" option, then you probably don't have the app installed.  Click on the gear icon to bring up the Settings dialog box.  The Logeion iOS App will be disabled.</p>
+<p spacebelow=10>If you are on an iOS device and you do not see the "Logeion iOS App" line, then you probably don't have the app installed.  Go to "Greek Word Lookups" on the About page and tap "Lookup Sites".  The Logeion iOS App will be turned off.</p>
 <p spacebelow=10><img src="binfile:help/images/details_lookup_ios_disabled.png"></p>
-<p spacebelow=10>Click on the switch next to the name to enable it.  If it enables, then you are good to go.  But probably you will see the following message...</p>
+<p spacebelow=10>Tap the switch next to the name to turn it on.  If it turns on, you are good to go.  But probably you will see the following message...</p>
 <p spacebelow=10><img src="binfile:help/images/details_lookup_nologeion.png"></p>
-<p spacebelow=10>If you click "OK" then nothing will happen.  But if you click the "Install Logeion" button, then the program will open the iOS App Store to the Logeion app so you can install it.</p>
+<p spacebelow=10>If you tap "OK" nothing happens.  But if you tap the "Install Logeion" button, the program opens the iOS App Store at the Logeion app so you can install it.</p>
 <p spacebelow=10><img src="binfile:help/images/details_logeion_appstore.png"></p>
-<p spacebelow=10>After you have installed Logeion, try again to enable the line in the Setting dialog.  This time it should work.</p>
-<p spacebelow=10><img src="binfile:help/images/details_logeion_enabled.png"></p>
-<p spacebelow=10>Now you can click on the "Logeion iOS App" line in the list of available sites, and it will take you immediately to the entry for that word in the Logeion App on your device.</p>
+<p spacebelow=10>After you have installed Logeion, turn its line in "Lookup Sites" on again.  This time it should work.  Now you can tap the "Logeion iOS App" line in the list of lookup sites, and it takes you immediately to the entry for that word in the Logeion app on your device.</p>
 <p spacebelow=10><img src="binfile:help/images/details_logeion_logos.png"></p>
-<p spacebelow=10>Logeion is a wonderful resource (both the App and on the Web) because it contains several excellent Ancient Greek dictionaries including the venerable "Liddell-Scott-Jones" (LSJ) as well as the "Abbott-Smith NT".</p>
-<p spacebelow=10>Having Logeion on your device means lookups are almost instantaneous as you do not need to wait for the web browser to connect to a website.  And you never need worry about connectivity issues.  If you have an iOS device, I encourage you to get Logeion.  Because of its speed, I use it whenever I want a fuller definition of a word than the gloss which this app provides.</p>
+<p spacebelow=10>Logeion is a wonderful resource (both the app and on the web) because it contains several excellent Ancient Greek dictionaries, including the venerable "Liddell-Scott-Jones" (LSJ) as well as the "Abbott-Smith NT".</p>
+<p spacebelow=10>Having Logeion on your device means lookups are almost instantaneous, as you do not need to wait for the web browser to connect to a website.  And you never need to worry about connectivity issues.  If you have an iOS device, I encourage you to get Logeion.  Because of its speed, I use it whenever I want a fuller definition of a word than the gloss which this app provides.</p>

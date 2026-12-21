@@ -1,7 +1,7 @@
 <p>Singular	<u>-ι</u>	<u>-υ</u></p>
 <p>nom.	ἡ πόλις	ὁ πῆχυς</p>
 <p>voc.	πόλι	πῆχυ</p>
-<<p>acc.	πόλιν	πῆχυν</p>
+<p>acc.	πόλιν	πῆχυν</p>
 <p>gen.	πόλεως	πήχεως</p>
 <p spacebelow="5">dat.	πόλει	πήχει</p>
 <p>Plural</p>
