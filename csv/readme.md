@@ -1,7 +1,9 @@
 ### This is the main database table as a TAB delimited text file in case anyone wants to work with the data in raw form.
 
 -----------------------------------------------------
-**dictionary.txt** is the main dictionary table containing the base form of every word found in the SBLGNT.  There are six columns in each record.
+**dictionary.txt** is the main dictionary table containing the base form of every word found in the SBLGNT.  There are seven columns in each record.
+
+The file is UTF-8 text with no header row, one word per line. A line break inside a field is written as `<cr>`. Fields that contain quotation marks follow the usual CSV rules: the field is enclosed in double quotes, and quotation marks inside it are doubled.
 
 col 1 : lemma - the "dictionary" form of the word - for nouns and adjectives this is the nom. sg. masc. form., for verbs this is the present indicative, 1st sg., etc.  Because this column is the primary key of the database it must be unique.  So for "δέω" which is the dictionary form of two different words, one meaning "to bind" and one meaning meaning "to lack", "δέω" is the lemma for "to bind" while "δέω2" is the lemma for "to lack".
 
